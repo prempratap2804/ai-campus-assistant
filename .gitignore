@@ -1,0 +1,9 @@
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+*.gguf
+*.exe
+*.dll
+*.zip
+evaluation/raw-*.json

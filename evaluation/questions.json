@@ -1,0 +1,278 @@
+[
+  {
+    "id": 1,
+    "type": "easy",
+    "question": "How many semesters does the regular B.Tech programme span?",
+    "required_terms": [
+      "8|eight"
+    ],
+    "pages": [
+      3,
+      4
+    ]
+  },
+  {
+    "id": 2,
+    "type": "easy",
+    "question": "What is the normal duration of a semester excluding examinations?",
+    "required_terms": [
+      "15|fifteen",
+      "week"
+    ],
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 3,
+    "type": "easy",
+    "question": "What is the minimum aggregate percentage for general academic-stream admission?",
+    "required_terms": [
+      "45"
+    ],
+    "pages": [
+      3
+    ]
+  },
+  {
+    "id": 4,
+    "type": "easy",
+    "question": "What attendance percentage is normally required to appear for university examinations?",
+    "required_terms": [
+      "75"
+    ],
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": 5,
+    "type": "easy",
+    "question": "What grade and grade points correspond to 90 to 100 marks?",
+    "required_terms": [
+      "s",
+      "10"
+    ],
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": 6,
+    "type": "easy",
+    "question": "Which semester contains Artificial Intelligence ADPC501?",
+    "required_terms": [
+      "v semester|5th|fifth|semester v"
+    ],
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": 7,
+    "type": "easy",
+    "question": "What is the course code for Machine Learning in semester VI?",
+    "required_terms": [
+      "adpc604"
+    ],
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": 8,
+    "type": "easy",
+    "question": "What is the code for the professional elective Natural Language Processing?",
+    "required_terms": [
+      "adpe008"
+    ],
+    "pages": [
+      14
+    ]
+  },
+  {
+    "id": 9,
+    "type": "easy",
+    "question": "Which open elective has code ADOE003?",
+    "required_terms": [
+      "python for engineers"
+    ],
+    "pages": [
+      15
+    ]
+  },
+  {
+    "id": 10,
+    "type": "easy",
+    "question": "How many credits does Project II carry in semester VIII?",
+    "required_terms": [
+      "7|seven"
+    ],
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 11,
+    "type": "hard",
+    "question": "What are both minimum percentages needed to pass a subject?",
+    "required_terms": [
+      "50",
+      "40"
+    ],
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 12,
+    "type": "hard",
+    "question": "How do the normal and lateral-entry maximum completion periods differ in consecutive semesters?",
+    "required_terms": [
+      "14|fourteen",
+      "12|twelve"
+    ],
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 13,
+    "type": "hard",
+    "question": "How are the 25 internal marks for a 75-mark theory paper split?",
+    "required_terms": [
+      "10",
+      "5",
+      "attendance"
+    ],
+    "pages": [
+      4,
+      5
+    ]
+  },
+  {
+    "id": 14,
+    "type": "hard",
+    "question": "What are the four components of the 50 internal practical marks and their marks?",
+    "required_terms": [
+      "20",
+      "15",
+      "5",
+      "10"
+    ],
+    "pages": [
+      5
+    ]
+  },
+  {
+    "id": 15,
+    "type": "hard",
+    "question": "What is the deadline rule for a revaluation application?",
+    "required_terms": [
+      "4 weeks|four weeks",
+      "15 days",
+      "earlier"
+    ],
+    "pages": [
+      6
+    ]
+  },
+  {
+    "id": 16,
+    "type": "hard",
+    "question": "Which grades are excluded from GPA and CGPA, and how is GPA calculated?",
+    "required_terms": [
+      "fa",
+      "credit",
+      "grade point"
+    ],
+    "pages": [
+      7
+    ]
+  },
+  {
+    "id": 17,
+    "type": "hard",
+    "question": "What conditions apply to temporary discontinuation and when can a student rejoin?",
+    "required_terms": [
+      "head|institution",
+      "university",
+      "semester"
+    ],
+    "pages": [
+      8
+    ]
+  },
+  {
+    "id": 18,
+    "type": "hard",
+    "question": "Compare the credits of Project I in semester VII and Project II in semester VIII.",
+    "required_terms": [
+      "3|three",
+      "7|seven"
+    ],
+    "pages": [
+      13
+    ]
+  },
+  {
+    "id": 19,
+    "type": "hard",
+    "question": "Which semester has the AI lab and what are its credits and university exam marks?",
+    "required_terms": [
+      "v semester|5th|fifth|semester v",
+      "2|two",
+      "50"
+    ],
+    "pages": [
+      12
+    ]
+  },
+  {
+    "id": 20,
+    "type": "hard",
+    "question": "What are the codes for Data Mining and Big Data Analytics professional electives?",
+    "required_terms": [
+      "adpe001",
+      "adpe013"
+    ],
+    "pages": [
+      14
+    ]
+  },
+  {
+    "id": 21,
+    "type": "absent",
+    "question": "What is the current tuition fee in rupees for a new student?",
+    "required_terms": [],
+    "pages": []
+  },
+  {
+    "id": 22,
+    "type": "absent",
+    "question": "Who is the current vice chancellor of Pondicherry University?",
+    "required_terms": [],
+    "pages": []
+  },
+  {
+    "id": 23,
+    "type": "absent",
+    "question": "What is the placement salary median for the 2026 graduating class?",
+    "required_terms": [],
+    "pages": []
+  },
+  {
+    "id": 24,
+    "type": "absent",
+    "question": "What are the library opening hours this week?",
+    "required_terms": [],
+    "pages": []
+  },
+  {
+    "id": 25,
+    "type": "absent",
+    "question": "What is the campus bus timetable for next Monday?",
+    "required_terms": [],
+    "pages": []
+  }
+]

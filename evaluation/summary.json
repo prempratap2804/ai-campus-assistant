@@ -1,0 +1,18 @@
+[
+  {
+    "top_k": 1,
+    "questions": 25,
+    "automatic_accuracy": 0.48,
+    "mean_seconds": 1.636,
+    "unsupported_review_flag_rate": 0,
+    "server_peak_rss_mb_entire_session": 774.5
+  },
+  {
+    "top_k": 3,
+    "questions": 25,
+    "automatic_accuracy": 0.48,
+    "mean_seconds": 3.033,
+    "unsupported_review_flag_rate": 0,
+    "server_peak_rss_mb_entire_session": 774.5
+  }
+]

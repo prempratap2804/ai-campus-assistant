@@ -1,0 +1,12 @@
+{
+  "os": "Windows 11 build 26300",
+  "python": "3.13.7",
+  "logical_processors": 12,
+  "physical_memory_gib": 15.7,
+  "runtime": "llama.cpp b13729 Windows CPU x64",
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M GGUF",
+  "threads": 4,
+  "context_tokens": 4096,
+  "temperature": 0,
+  "max_output_tokens": 180
+}
